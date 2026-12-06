@@ -51,12 +51,14 @@ export const initAspectRatioBinding = (params, pane, onAspectRatioChange) => {
   return pane
     .addBinding(params, "aspectRatio", {
       options: {
+        auto: window.innerWidth / window.innerHeight,
         "1:1": 1 / 1,
         "3:4": 3 / 4,
         "4:3": 4 / 3,
         "3:5": 3 / 5,
         "4:5": 4 / 5,
         "9:16": 9 / 16,
+        "16:9": 16 / 9,
       },
       label: "ratio",
     })
